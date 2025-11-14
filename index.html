@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PAGE 1: USERNAME SCREEN -->
+  <div class="screen" id="startScreen">
+    <h1>Welcome to the Quiz</h1>
+    <input type="text" id="usernameInput" placeholder="Enter your name">
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <!-- PAGE 2: QUIZ SCREEN -->
+  <div class="screen hidden" id="quizScreen">
+    <div class="top">
+      <h2 id="showName"></h2>
+      <div id="score">Score: 0</div>
+    </div>
+
+    <div id="questionBox"></div>
+    <div id="options"></div>
+
+    <div class="controls">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+
+  <!-- PAGE 3: RESULT SCREEN -->
+  <div class="screen hidden" id="resultScreen">
+    <h1>Quiz Completed</h1>
+    <p id="finalText"></p>
+    <button id="restartBtn">Restart Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
